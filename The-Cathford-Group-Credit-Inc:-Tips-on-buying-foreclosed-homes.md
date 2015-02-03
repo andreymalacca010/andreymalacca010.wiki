@@ -8,7 +8,7 @@ _So if you're one of those, here are a few tips to guide you in purchasing a for
 
 **- Go online and search for REO (real estate owned by a bank) property listings in your chosen area.** The REO tag means that the house has been foreclosed and that it is now put on the market by the lender.
 
-**- A foreclosed house come "as is", which means that the buyer will have to shoulder costs for any repairs on the house that might be involved. **And there is very little room for negotiation so don't keep your hopes up for any discount.
+**- A foreclosed house come "as is", which means that the buyer will have to shoulder costs for any repairs on the house that might be involved.** And there is very little room for negotiation so don't keep your hopes up for any discount.
 
 **- Secure a pre-approval letter from your lender even before you start making offers.** Oftentimes, buyers would remember to engage a real estate broker first thing, and then forget the all important factor of how to get financing. Keep in mind that banks will almost always require proof of financial capability so this letter is essential -- unless of course you're paying in cash. 
 
